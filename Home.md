@@ -14,6 +14,6 @@ gelles@brandeis.edu
 **Acknowledgements**:  Some parts of the development of this software were funded by grants from [NIGMS](http://www.nigms.nih.gov).
 
 **Documentation**:
-A programmatically generated list of the routines is in `documentation/index.html`. 
+A programmatically generated list of the routines with some usage instructions and dependency information is in `documentation/index.html`. 
 
 **Requirements**: Some of the programs contained here require features that are present only in recent versions of Matlab.  You may encounter problems if you use them with a non-current version.  Some of the programs require the **Parallel Computing Toolbox**, **Statistics and Machine Learning Toolbox**, and/or **Optimization Toolbox**.  
